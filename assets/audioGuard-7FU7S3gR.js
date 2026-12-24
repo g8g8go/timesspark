@@ -1,0 +1,1 @@
+function f(n){const e=[];for(let t=0;t+160<=n.length;t+=160){let r=0;for(let l=t;l<t+160;l++)r+=n[l]*n[l];const s=Math.sqrt(r/160);if(!Number.isFinite(s))return!1;s>1e-4&&e.push(s)}if(e.length<6)return!1;e.sort((t,r)=>t-r);const o=e[Math.floor(e.length*.95)];return o>.001&&o>1.35*e[Math.floor(e.length*.1)]}export{f as usableClip};
